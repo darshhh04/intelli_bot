@@ -55,7 +55,7 @@ Streamlit chat UI (session-based conversation memory)
 ## Setup (local)
 
 ```bash
-git clone https://github.com/<your-username>/intelli_bot.git
+git clone https://github.com/darshhh04/intelli_bot.git
 cd intelli_bot
 
 python -m venv .venv
